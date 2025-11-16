@@ -1,0 +1,17 @@
+@import 'src/styles/hero.css';
+@import 'src/styles/catalogue.css';
+@import 'src/styles/about.css';
+
+body {
+  background-color: #64ccbe;
+  padding: 0 120px;
+  margin: 0;
+  font-family: 'Unbounded', sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+button {
+  font-family: 'Unbounded', sans-serif;
+}
+

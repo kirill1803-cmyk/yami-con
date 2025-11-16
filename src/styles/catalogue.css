@@ -1,0 +1,56 @@
+.catalogue{
+
+}
+.catalogue__title{
+font-size: 46px;
+margin-bottom: 50px;
+}
+.catalogue__content {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+}
+.catalogue__content__card {
+background-color: #fff;
+border-radius: 25px;
+padding: 14px 16px 16px 16px;
+}
+.catalogue__content__card__image {
+   width: 253px;
+   height: 189px; 
+}
+.catalogue__content__card__footer {
+   display: flex;
+   justify-content: space-between;
+}
+.catalogue__content__card__description {
+   display: flex;
+   width: 100%;
+   justify-content: space-between;
+color: #1A4640;
+}
+.catalogue__content__card__description__price {
+padding-top: 22px;
+font-weight: 300;
+font-size: 14px;
+padding-bottom: 10px;
+}
+.catalogue__content__card__description__title {
+font-size: 14px;
+color: #1A4640;
+}
+.catalogue__content__card__button {
+ position: relative;
+width: 114px;
+height: 29px;
+color: #DE5A9D;
+border: 0.5px solid #DE5A9D; 
+background-color: #fff;
+border-radius: 25px; 
+margin-top: 10px;
+}
+.catalogue__content__offer {
+   background-image: url(./picture-image-9.jpg);
+   width: 1000px;
+   height: 500px;
+}
