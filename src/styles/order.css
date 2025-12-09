@@ -1,0 +1,58 @@
+.order {
+padding-bottom: 100px;
+margin: 0 120px;
+}
+.order__content {
+display: flex;
+justify-content: space-between;
+}
+.order__content__container {
+width: 490px;
+}
+.order__content__title {
+font-size: 46px; 
+font-weight: 400;
+padding-bottom: 50px;
+}
+.order__content__container__button1 {
+border: 1px solid rgba(222, 90, 157, 1);
+border-radius: 25px;
+background-color: white;
+padding: 16px 417px 16px 20px;
+font-size: 20px;
+font-weight: 300;
+color: rgba(222, 90, 157, 0.5);
+margin-bottom: 20px;
+}
+.order__content__container__button2 {
+border: 1px solid rgba(222, 90, 157, 1);
+border-radius: 25px;
+background-color: white;
+padding: 16px 358px 16px 20px;
+font-size: 20px;
+font-weight: 300;
+color: rgba(222, 90, 157, 0.5);
+margin-bottom: 20px;
+}
+.order__content__container__button3 {
+border: 1px solid rgba(222, 90, 157, 1);
+border-radius: 25px;
+background-color: white;
+padding: 16px 405px 16px 20px;
+font-size: 20px;
+font-weight: 300;
+color: rgba(222, 90, 157, 0.5);
+margin-bottom: 20px;
+}
+.order__content__container__button4 {
+background-color: rgba(222, 90, 157, 1);
+border: none;
+border-radius: 25px;
+color: white;
+padding: 16px 186px 16px 186px;
+font-size: 20px;
+font-weight: 400;
+}
+.order__content__image {
+
+}
